@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мото Гараж</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <h1>Мото Гараж</h1>
+            </div>
+            <p>Маркет мотоциклов</p>
+            <b>Купи мотоцикл тут</b>
+        </div>
+    </header>
+    
+    <nav>
+        <a href="#motocikl">Мотоциклы</a>
+        <a href="#kvadro">Квадроциклы</a>
+        <a href="#cold-bike">Снегоходы</a>
+        <a href="#cart">Корзина (<span id="cart-count">0</span>)</a>
+    </nav>
+
+    <main>
+        <h3>Каталог мотоциклов</h3>
+        
+        <div class="filter-container">
+            <div class="filter-buttons">
+                <button data-filter="all" class="filter-btn active">Все товары</button>
+                <button data-filter="low" class="filter-btn">до 600 000 ₽</button>
+                <button data-filter="medium" class="filter-btn">600 000 – 999 999 ₽</button>
+                <button data-filter="high" class="filter-btn">от 1 000 000 ₽</button>
+            </div>
+        </div>
+
+        <section id="motocikl">
+            <div class="products-grid">
+                <!-- Товар 1 -->
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>Kayo K1 250MX</h3>
+                        <p>Среднеразмерный мотоцикл для эндуро/кросса</p>
+                        <img src="Kayo%20k1%20250mx.jpg" alt="Kayo K1">
+                        <div class="product-footer">
+                            <p class="price">Цена: 150 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Товар 2 -->
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>Kayo TT Basic YX125</h3>
+                        <p>Лёгкий и красивый питбайк</p>
+                        <img src="Kayo.jpg" alt="Kayo TT">
+                        <div class="product-footer">
+                            <p class="price">Цена: 109 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Товар 3 -->
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>Kayo K2 Pro</h3>
+                        <p>Полноразмерный кроссовый мотоцикл</p>
+                        <img src="Kayo%20k2%20pro.jpg" alt="Kayo K2">
+                        <div class="product-footer">
+                            <p class="price">Цена: 180 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Товар 4 -->
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>KTM 250 SX</h3>
+                        <p>Мотоцикл для кросса</p>
+                        <img src="ktm.jpg" alt="KTM">
+                        <div class="product-footer">
+                            <p class="price">Цена: 600 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Товар 5 -->
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>Минск</h3>
+                        <p>Советский мотоцикл</p>
+                        <img src="минск.jpg" alt="Минск">
+                        <div class="product-footer">
+                            <p class="price">Цена: 1 000 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Товар 6 -->
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>Альфа</h3>
+                        <p>Легендарный мотоцикл</p>
+                        <img src="альфа.jpg" alt="Альфа">
+                        <div class="product-footer">
+                            <p class="price">Цена: 1 000 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <h2>Каталог квадроциклов</h2>
+        <section id="kvadro">
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>Arctic Cat 650</h3>
+                        <p>Туристический квадроцикл</p>
+                        <img src="Cat.webp" alt="Arctic Cat">
+                        <div class="product-footer">
+                            <p class="price">Цена: 2 000 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>Yamaha Raptor 250</h3>
+                        <p>Спортивный квадроцикл</p>
+                        <img src="yamaha.jpg" alt="Yamaha">
+                        <div class="product-footer">
+                            <p class="price">Цена: 165 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>BRP 650</h3>
+                        <p>Утилитарный квадроцикл</p>
+                        <img src="brp.jpg" alt="BRP">
+                        <div class="product-footer">
+                            <p class="price">Цена: 999 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <h2>Каталог снегоходов</h2>
+        <section id="cold-bike">
+            <div class="products-grid">
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>Тайга</h3>
+                        <p>Классический снегоход</p>
+                        <img src="снегоход.jpg" alt="Тайга">
+                        <div class="product-footer">
+                            <p class="price">Цена: 500 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>Arctic Cat M 8000</h3>
+                        <p>Спортивный снегоход</p>
+                        <img src="кет.jpg" alt="Arctic Cat M">
+                        <div class="product-footer">
+                            <p class="price">Цена: 2 000 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-info">
+                        <h3>Ski-Doo Skandic WT 600 E-TEC</h3>
+                        <p>Горный снегоход</p>
+                        <img src="брп.jpg" alt="Ski-Doo">
+                        <div class="product-footer">
+                            <p class="price">Цена: 1 500 000 ₽</p>
+                            <button class="details-btn" style="display:none;">Подробнее</button>
+                            <a href="#" class="buy-btn">Купить</a>
+                            <button class="add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Корзина -->
+        <section id="cart">
+            <h2>🛒 Корзина</h2>
+            <div id="cart-items">
+                <p class="empty-cart">Корзина пуста</p>
+            </div>
+            <div id="cart-total" style="display: none;">
+                <p>Итого: <span id="total-price">0</span> ₽</p>
+                <button id="clear-cart-btn">Очистить корзину</button>
+                <button id="checkout-btn">Оформить заказ</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Мото Гараж</p>
+        <p>Все права защищены</p>
+        <p>8 911-444-77-26</p>
+    </footer>
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal-btn">&times;</span>
+            <h2>Оформление заказа</h2>
+            <form id="order-form">
+                <div class="form-group">
+                    <label for="fullname">ФИО:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Введите номер телефона" required>
+                </div>
+                 <div class="form-group">
+                    <label for="phone">телефон:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+79114477726" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Адрес:</label>
+                    <textarea id="address" name="address"  rows = "2"  required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="delivery-time">Желаемое время доставки:</label>
+                    <input type="tel" id="datetime-local" name="delivery-time" required>
+                </div>
+                <div class="form-group">
+                    <label for="card-number">Номер банковской карты:</label>
+                    <input type="tel" id="card-number" name="card-number" placeholder="0123 4567 8901 2345" maxlength="19" required>
+                </div>
+                <div class="form-actions">
+                    <button type="button">id="cancel-order"</button>
+                    <button type="submit">Подтвердить заказ</button>
+                </div>   
+            </form>
+        </div>
+    </div>    
+</body>
+</html>
